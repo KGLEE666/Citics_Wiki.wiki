@@ -1,1 +1,0 @@
-[202104 SmartBI数据治理V1] https://v6.modao.cc/app/knjxn5nkvphbyg?simulator_type=device&sticky
