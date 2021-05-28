@@ -1,0 +1,1 @@
+[从巨潮网下载指定上市公司的年报pdf](https://github.com/KGLEE666/Citics_Wiki/blob/main/cinfoSpyder)
